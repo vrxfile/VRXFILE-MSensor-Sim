@@ -1,0 +1,38 @@
+# ==============================================================================
+# VRXFILE Magnetometer Simulator — Python Dependencies (requirements.txt)
+# ==============================================================================
+# Runtime: Python 3.12+ (tested on Python 3.12 / 3.13, Windows & Linux)
+# Supports: 8 spacecraft 3-axis magnetometer architectures:
+#           1. STMicroelectronics IIS2MDCTR (±49.152 G, 1.5 mG/LSB, 3-wire SPI / I2C)
+#           2. STMicroelectronics LIS3MDLTR (±4/8/12/16 G, 4-wire SPI / I2C)
+#           3. Honeywell HMC1053 (±6.0 G, AMR Bridge + 3×INA + Set/Reset + 24-bit ADC)
+#           4. MEMSIC MMC5983MA (±8.0 G, 18-bit / 16-bit, SET/RESET, 4-wire SPI / I2C)
+#           5. Texas Instruments 3×DRV425-Q1 (±20/±2 G Fluxgate Triad, 24-bit ADC / Analog)
+#           6. PNI RM3100 (±8.0 G Magneto-Inductive, 24-bit CC=200/100/50, SPI / I2C)
+#           7. Sensitec 3×AFF755B (±5/±2 G AMR Triad + ±150mA Flip + 24-bit PGA ADC)
+#           8. MDT 3×TMR2905D (±5.0 G MgO TMR Triad, SD 5kΩ / BD 45kΩ, Ratiometric 24-bit ADC)
+#           Interactive 3D CAD + Earth Dipole Magnetic Field Viewport,
+#           Dark / Light UI Theme Switcher, E3 Circuit Schematic Generator
+#           (SPI / I2C / Analog), Technical Specifications Comparison Table
+#           (8 models), Wiring Schematics, Flight C Code, and Pure-Black
+#           Vector Unicode PDF Export.
+#
+# All libraries used by VRXFILE-MSensor-Sim.py are part of the Python
+# standard library (zero external PyPI packages or native .dll dependencies):
+#
+#   - os                 : Filesystem path checks for system TrueType fonts
+#   - sys                : Python runtime environment interface
+#   - math               : Earth dipole geomagnetic field, Euler transforms, 3D projection
+#   - zlib               : FlateDecode stream compression for embedded PDF export
+#   - struct             : Big-endian binary parsing of TrueType (.ttf) font tables
+#   - datetime           : Report timestamps and default PDF filename generation
+#   - tkinter            : Core desktop GUI, 3D/E3/Telemetry Canvas, Modal Dialogs
+#   - tkinter.ttk        : Themed Combobox (clam theme) and Notebook tab widget
+#   - tkinter.filedialog : Native OS Save-As dialog for PDF report export
+#   - tkinter.messagebox : Native OS status and error notification dialogs
+#
+# Note: On Debian/Ubuntu Linux, install the system Tk package if not bundled:
+#   sudo apt-get install python3-tk
+#
+# Because every dependency is built into Python, `pip install -r requirements.txt`
+# completes cleanly with no third-party downloads required.
